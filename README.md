@@ -24,7 +24,7 @@ that keep everything running.
 
 ## Elsewhere
 
-My side projects live under Cubolo (formerly Jiant).
+My side projects live under Cubolo.
 
 ## Get in touch
 
