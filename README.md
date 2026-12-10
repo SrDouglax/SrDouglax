@@ -1,4 +1,8 @@
-# Hi, I'm Douglas 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Douglas. AI agents, orchestration and infra." src="assets/banner-dark.svg" width="100%">
+</picture>
 
 I build AI agent tooling, orchestration and infrastructure. I like making agents
 work together reliably, from memory and handoff between coding CLIs to the servers
@@ -12,7 +16,11 @@ that keep everything running.
 
 ## Stack
 
-TypeScript · Go · Python · Shell · Docker · Linux
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img alt="TypeScript, Go, Python, Shell, Docker, Linux" src="assets/stack-dark.svg" height="48">
+</picture>
 
 ## Elsewhere
 
