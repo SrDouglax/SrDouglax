@@ -1,36 +1,25 @@
-# My Deployed Sites
+# Hi, I'm Douglas 👋
 
-## 🚀 Apliquei (Only Portuguese Available)  
-> Set of tools to help university entrance exam candidates.
-> 
-> [Visit Apliquei](https://apliquei.vercel.app/)
+I build AI agent tooling, orchestration and infrastructure. I like making agents
+work together reliably, from memory and handoff between coding CLIs to the servers
+that keep everything running.
 
----
+## What I work on
 
-## 🎬 Pickfilm (Only Portuguese Available)  
-> Let luck decide what you will watch next.
-> 
-> [Visit Pickfilm](https://pickfilm.vercel.app/) | [Github](https://github.com/SrDouglax/Filmeeter)
+- Agent orchestration and tooling around coding agents like Claude Code and Codex
+- Self-hosted infrastructure and the pipelines that deploy it
+- Small tools that remove friction from my own workflow
 
----
+## Stack
 
-## 👩‍🦱 Womenscientists (Only Portuguese Available)  
-> For literary fair school work 3rd year high school.
-> 
-> [Visit Womenscientists](https://womenscientists.vercel.app) | [Github](https://github.com/SrDouglax/womenscientists)
+TypeScript · Go · Python · Shell · Docker · Linux
 
----
+## Elsewhere
 
-## ☕ Café Filosófico (Only Portuguese Available)  
-> Website for school debate event.
-> 
-> [Visit Café Filosófico](https://cafe-filosofico.web.app/)
+My side projects live under Cubolo (formerly Jiant).
 
----
+## Get in touch
 
-## 🎓 Vocaciona (Only Portuguese Available)  
-> Vocational test focused on displaying results for the ENEM.
-> 
-> [Visit Vocaciona](https://vocaciona.vercel.app/)
-
-## Projects made in mobile: [itch.io](https://jiant-studios.itch.io/)
+- Site: https://srdouglax.vercel.app
+- Email: meioameio8686@gmail.com
+- LinkedIn: https://www.linkedin.com/in/mrdouglax/
