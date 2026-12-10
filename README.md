@@ -24,7 +24,7 @@ that keep everything running.
 
 ## Elsewhere
 
-My side projects live under Cubolo.
+My side projects live under [Cubolo](https://cubolo.mrdouglax.xyz).
 
 ## Get in touch
 
