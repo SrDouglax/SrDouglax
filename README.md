@@ -28,6 +28,6 @@ My side projects live under [Cubolo](https://cubolo.mrdouglax.xyz).
 
 ## Get in touch
 
-- Site: https://srdouglax.vercel.app
+- Site: https://mrdouglax.xyz
 - Email: meioameio8686@gmail.com
 - LinkedIn: https://www.linkedin.com/in/mrdouglax/
